@@ -26,3 +26,12 @@ Este es un software de ERP en desarrollo, los modulos con los que contara son:
 ## RRHH
 - Gestión de trabajadores
 - Evaluación del desempeño.
+
+## SRM
+- A quienes debo
+- Contacto con el proveedor
+- Comparativa de precios
+
+## Punto de Venta
+- Registrar ventas(caja)
+- Lectura del catalogo
